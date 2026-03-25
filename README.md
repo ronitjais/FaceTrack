@@ -64,7 +64,7 @@ If Git LFS is not installed on your machine yet, download it from [git-lfs.com](
 2. Clone the repository:
 
 ```bash
-git clone https://github.com/Mohakkalra03/FaceTrack.git
+git clone https://github.com/ronitjais/FaceTrack.git
 cd FaceTrack
 ```
 
