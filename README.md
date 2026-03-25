@@ -69,6 +69,9 @@ cd FaceTrack
 ```
 
 3. Create and activate a virtual environment.
+```bash
+venv\Scripts\activate.bat
+```
 4. Install dependencies:
 
 ```bash
